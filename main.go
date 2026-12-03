@@ -40,7 +40,7 @@ func main() {
 
 	// 主窗口：宽度够放下两列卡片。
 	window := app.Window.NewWithOptions(application.WebviewWindowOptions{
-		Title:            "内置组件",
+		Title:            "Wails · 内置组件",
 		Width:            1000,
 		Height:           640,
 		URL:              "/",
