@@ -1,0 +1,10 @@
+{
+  "name": "go-wails3-builtin-components-demo",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "pnpm --dir frontend run dev",
+    "build": "pnpm --dir frontend run build",
+    "start": "pnpm run build && go run ."
+  }
+}

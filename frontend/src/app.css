@@ -1,0 +1,95 @@
+/* 覆盖 sakura 的居中窄栏，让卡片铺满窗口。 */
+body {
+  max-width: none;
+  margin: 0;
+  padding: 22px;
+  box-sizing: border-box;
+  background: #f7f7f8;
+  font-size: 15px;
+}
+
+/* 两列卡片网格。 */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+/* 单张卡片：白底 + 细边，高度随内容。 */
+.card {
+  margin: 0;
+  padding: 14px 16px 12px;
+  background: #fff;
+  border: 1px solid #e6e6e8;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #8a8a90;
+}
+
+/* 按钮横排，放不下就换行。 */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 34px;
+  align-items: center;
+}
+
+.actions button {
+  margin: 0;
+  padding: 5px 12px;
+  font-size: 13px;
+  line-height: 1.4;
+  border-radius: 7px;
+  border: 1px solid #dcdce0;
+  background: #fbfbfc;
+  color: #2b2b30;
+}
+
+.actions button:hover {
+  background: #f1f1f4;
+}
+
+/* 结果行固定占位，避免点完按钮卡片高度跳动。 */
+.result {
+  margin: 0;
+  min-height: 18px;
+  font-size: 12px;
+  color: #6b6b72;
+  word-break: break-all;
+}
+
+/* 右键菜单的落点：虚线框，面积给足好点。 */
+.menu-zone {
+  /* Wails 运行时读这个变量，值就是 Go 里注册的菜单名 */
+  --custom-contextmenu: builtin-menu;
+  /* 关掉浏览器默认右键菜单 */
+  --default-contextmenu: hide;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px dashed #d3d3d8;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #9a9aa0;
+  user-select: none;
+}
+
+/* 事件卡片里的大号时钟。 */
+.tick {
+  font-size: 26px;
+  font-variant-numeric: tabular-nums;
+  color: #2b2b30;
+  letter-spacing: 0.04em;
+}

@@ -1,0 +1,11 @@
+# 前端依赖与构建产物
+frontend/node_modules/
+frontend/dist/*
+# 保留目录本身，让 //go:embed 在没有打包前端时也能编译
+!frontend/dist/.gitkeep
+
+# 编译输出
+bin/
+*.app
+# macOS 目录元数据
+.DS_Store
